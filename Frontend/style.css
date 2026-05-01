@@ -1,0 +1,140 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* BACKGROUND */
+body {
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+    color: #fff;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+header h1 {
+    font-size: 2.2rem;
+}
+
+header p {
+    color: #94a3b8;
+}
+
+/* CARD STYLE */
+.card {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+/* CONTROLS */
+.controls {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+}
+
+.controls input {
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+}
+
+.controls button {
+    padding: 10px 15px;
+    border: none;
+    background: #3b82f6;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.controls button:hover {
+    background: #2563eb;
+}
+
+/* MAIN LAYOUT */
+.main {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+/* GRID */
+#grid {
+    display: grid;
+    gap: 5px;
+    margin-top: 10px;
+}
+
+/* CELL */
+.cell {
+    width: 60px;
+    height: 60px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* COLORS */
+.safe {
+    background: #22c55e;
+}
+
+.unknown {
+    background: #64748b;
+}
+
+.danger {
+    background: #ef4444;
+}
+
+.agent {
+    background: #3b82f6;
+    animation: pulse 1s infinite;
+}
+
+/* ANIMATION */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+/* DASHBOARD */
+.metric {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+    padding: 10px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 8px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+    .main {
+        grid-template-columns: 1fr;
+    }
+}
